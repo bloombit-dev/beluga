@@ -1,21 +1,28 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/beluga-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/beluga-light.svg">
-    <img alt="Beluga Braille ASCII art logo" src="./assets/beluga-light.svg" width="240">
-  </picture>
-</p>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/beluga-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/beluga-light.svg">
+  <img alt="Beluga Braille ASCII art logo" src="./assets/beluga-light.svg" width="240">
+</picture>
+  
+beluga: Haskell :heart: Binary Ninja
 
-<h1 align="center">beluga</h1>
+<h3>
+    
+  [Documentation](https://bloombit.dev/documentation/beluga/index.html)
+    
+</h3>
 
-<p align="center">
-  <a href="https://haskell.org/"><img alt="Made in Haskell" src="https://img.shields.io/badge/Made%20in-Haskell-%235e5086?logo=haskell"></a>
-</p>
+[![Haskell](https://img.shields.io/badge/Made%20in-Haskell-%235e5086?logo=haskell)](https://www.haskell.org)
 
-<p align="center">
-  Program analysis and bindings in Haskell for binary ninja with support for the medium level SSA intermediate language.
-</p>
+</div>
 
+---
+Beluga implements:
+
+- [AnalysisContext](https://bloombit.dev/documentation/beluga/Binja-AnalysisContext.html): Lifted high level type suitable for pure haskell code
+- Partial low level binary ninja bindings
+---
 
 ## Build Instructions
 Symlink binary ninja core shared objects to package root.
@@ -31,10 +38,6 @@ Then build and exec the demo (after changing the path to your license and binary
 - stack init
 - stack build --extra-lib-dirs "$(pwd)"
 - stack run example --extra-lib-dirs "$(pwd)" -- +RTS -N14 -sstats -RTS
-
-## Documentation
-
-Haddock-generated documentation is hosted [here](https://bloombit.dev/documentation/beluga/index.html).
 
 ## Branches
 Tested and implemented against an ultimate license install.
