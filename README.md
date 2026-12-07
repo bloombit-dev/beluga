@@ -1,6 +1,20 @@
-# beluga<img width="153" height="160" alt="Screenshot_2026-01-04_at_12 25 04_AM-removebg-preview" src="https://github.com/user-attachments/assets/88c1f6a6-4560-48be-bddc-969206510bb0" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/beluga-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/beluga-light.svg">
+    <img alt="Beluga Braille ASCII art logo" src="./assets/beluga-light.svg" width="240">
+  </picture>
+</p>
 
-Program analysis and bindings in Haskell for binary ninja with support for the medium level SSA intermediate language.
+<h1 align="center">beluga</h1>
+
+<p align="center">
+  <a href="https://haskell.org/"><img alt="Made in Haskell" src="https://img.shields.io/badge/Made%20in-Haskell-%235e5086?logo=haskell"></a>
+</p>
+
+<p align="center">
+  Program analysis and bindings in Haskell for binary ninja with support for the medium level SSA intermediate language.
+</p>
 
 
 ## Build Instructions
